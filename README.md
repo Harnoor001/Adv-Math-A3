@@ -1,6 +1,5 @@
-# Adv-Math-A3
 # Assignment03
-
+## Name: Harnoor Singh Khalsa (102303260)
 ##  Project Overview
 This project applies a non-linear transformation to NO₂ air quality data and estimates the parameters of a probability density function (PDF) for the transformed variable.
 
